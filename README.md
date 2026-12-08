@@ -16,7 +16,7 @@ I'm a second-year CS student who wants to understand how AI actually works under
 
 ## 🚀 Featured Project
 
-### [MindTrace: AI-Integrated Journal App](https://github.com/mdihsaan08/mindtrace)
+### [MindTrace: AI-Integrated Journal App](https://github.com/mdihsaan08/mindtrace-mobile)
 A journaling app that uses AI to support behavioral and mood improvement by helping users reflect on their entries and spot patterns over time.
 
 ---
